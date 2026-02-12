@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    background-color: yellow;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+}
+
+nav li {
+    text-align: left;
+}
+
+nav a {
+    display: block;
+    padding: 0.2rem;
+    text-decoration: none;
+    font-size: 0.6rem;
+    color: yellow;
+    background-color: yellow;
+    transition: all 1s ease;
+}
+
+/* On hover it disappears */
+nav a:hover {
+    background-color: white;
+    color: white;
+    transform: rotate(180deg) scale(0.1);
+}
+
+/* Current link hard to see */
+nav a.current {
+    background-color: yellow;
+    color: yellow;
+}
+
+/* Media Query */
+@media (min-width: 768px) {
+    nav ul {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    nav a {
+        font-size: 0.5rem;
+        letter-spacing: 5px;
+    }
+}

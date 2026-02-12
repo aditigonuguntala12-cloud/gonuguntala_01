@@ -1,0 +1,54 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    background-color: #1e1e1e;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column; /* vertical default */
+    list-style: none;
+}
+
+nav li {
+    text-align: center;
+}
+
+nav a {
+    display: block;
+    padding: 1rem;
+    text-decoration: none;
+    color: white;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Hover effect */
+nav a:hover {
+    background-color: #444;
+    color: #00d9ff;
+}
+
+/* Current page */
+nav a.current {
+    background-color: #00d9ff;
+    color: black;
+    font-weight: bold;
+}
+
+/* Media Query: Horizontal above 768px */
+@media (min-width: 768px) {
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    nav li {
+        flex: 1;
+    }
+}

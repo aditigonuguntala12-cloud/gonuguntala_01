@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Navigation Assignment</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link id="theme" rel="stylesheet" href="">
+    <script>
+        // Randomly load good.css or bad.css
+        window.onload = function() {
+            const styles = ["good.css", "bad.css"];
+            const randomStyle = styles[Math.floor(Math.random() * styles.length)];
+            document.getElementById("theme").setAttribute("href", randomStyle);
+        }
+    </script>
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#" class="current">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+</body>
+</html>
